@@ -1,4 +1,3 @@
-```markdown
 # Chatbot - Backend for Frontend (BFF)
 
 This project is a Backend for Frontend (BFF) developed in Python with Flask. It acts as a security intermediary between the client (Angular) and the main microservice (Spring Boot).
@@ -35,5 +34,3 @@ This BFF is the intermediate layer in the architecture:
 ### Running
 ```bash
 python main.py
-```
-```
